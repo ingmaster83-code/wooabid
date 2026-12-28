@@ -3,7 +3,7 @@ SITE = "우아입찰"
 DOMAIN = "wooabid.wooahouse.com"
 EMOJI = "📑"
 SUBID = "bid"
-NAVER_TOKEN = ""   # 네이버 서치어드바이저 메타태그 값 — 사용자 발급 후 입력
+NAVER_TOKEN = "f78334f8561008cf00a2674fa3bcf0e35cce97bd"   # 네이버 서치어드바이저 메타태그 값 — 사용자 발급 후 입력
 NAV = [("지역별", "/region/"), ("기관별", "/org/"), ("업종·품목별", "/type/"), ("입찰 안내", "/guide/")]
 RELATED = [("보조금패스 정부지원금", "https://bojopass.kr/"), ("우아건설 건설업체", "https://wooaconstruct.wooahouse.com/"),
            ("우아기업 기업 정보", "https://wooacorp.wooahouse.com/"), ("우아상권 동네 상권분석", "https://wooasanggwon.wooahouse.com/"),
